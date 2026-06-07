@@ -1,0 +1,18 @@
+# Build output
+/build/
+*.war
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tomcat
+/lib/
